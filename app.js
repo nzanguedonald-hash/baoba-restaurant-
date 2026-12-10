@@ -80,6 +80,7 @@ const PLATS = [
     prix: 2500,
     categorie: "Plats",
     stock: 30,
+    image: "images/spaghetti.jpg", // photo ajoutée depuis le lien Drive
   },
 
   // ---------- Desserts et Boissons ----------
