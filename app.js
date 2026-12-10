@@ -268,8 +268,13 @@ function afficherPlats() {
       const desactive = epuise || dansPanier >= reste;
 
       // La photo est ajoutée seulement si le plat en a une.
-      const photo = plat.image
-        ? '<img class="photo-plat" src="' + plat.image + '" alt="' + plat.nom + '" loading="lazy">'
+      // On encode chaque partie du chemin (espaces, accents) pour que
+      // l'image s'affiche même si le nom du fichier contient des espaces.
+      const srcImage = plat.image
+        ? plat.image.split("/").map(encodeURIComponent).join("/")
+        : "";
+      const photo = srcImage
+        ? '<img class="photo-plat" src="' + srcImage + '" alt="' + plat.nom + '">'
         : "";
 
       return (
