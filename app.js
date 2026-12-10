@@ -33,6 +33,7 @@ const PLATS = [
     prix: 1000,
     categorie: "Entrées",
     stock: 40,
+    image: "images/BEIGNET HARICOT.jpg",
   },
   {
     id: "puff",
@@ -41,6 +42,7 @@ const PLATS = [
     prix: 800,
     categorie: "Entrées",
     stock: 50,
+    image: "images/Puff-Puffs-Delicious-African-Deep-Fried-Dough-1.jpg",
   },
   {
     id: "salade",
@@ -49,6 +51,7 @@ const PLATS = [
     prix: 1500,
     categorie: "Entrées",
     stock: 25,
+    image: "images/SALADE DE BAOBA.jpg",
   },
   {
     id: "brochettes",
@@ -96,6 +99,7 @@ const PLATS = [
     prix: 1000,
     categorie: "Desserts et Boissons",
     stock: 40,
+    image: "images/Jus-de-gingembre-un-allie-sante-au-quotidien.png",
   },
   {
     id: "gateau-baobab",
@@ -104,6 +108,7 @@ const PLATS = [
     prix: 1500,
     categorie: "Desserts et Boissons",
     stock: 20,
+    image: "images/GATEAU DE BAOBA.jpg",
   },
   {
     id: "smoothie",
@@ -112,6 +117,26 @@ const PLATS = [
     prix: 1500,
     categorie: "Desserts et Boissons",
     stock: 30,
+    image: "images/JUS DE MANGUE.jpg",
+  },
+  // ---------- Nouveaux plats ajoutés depuis vos images ----------
+  {
+    id: "couscous",
+    nom: "Couscous camerounais",
+    description: "Couscous de maïs, sauce gombo et viande.",
+    prix: 3500,
+    categorie: "Plats",
+    stock: 20,
+    image: "images/couscous.jpg",
+  },
+  {
+    id: "eru",
+    nom: "Eru",
+    description: "Eru aux feuilles et au poisson fumé, servi avec water-fufu.",
+    prix: 3500,
+    categorie: "Plats",
+    stock: 20,
+    image: "images/eru.jpg",
   },
 ];
 
